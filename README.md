@@ -1,91 +1,61 @@
+# Dave Null · `/dave/null`
 
-<!--- About me section -->
-## Hi there, I'm Dave 👋 <br><br>
+**Linux Systems Engineer · Research Computing · Cloud Architecture · USMC Veteran**
 
-#### I'm a Husband, Father, Developer, Musician, Writer and Veteran Advocate.
- 
-[![Linkedin: davenull](https://img.shields.io/badge/-Dave%20Null-blue?style=plastic&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/davenull/)](https://www.linkedin.com/in/davenull/)
-[![Twitter Follow](https://img.shields.io/twitter/follow/davenull311?style=social)](https://twitter.com/davenull311)
+[Portfolio](https://davenull311.github.io/) · [LinkedIn](https://www.linkedin.com/in/davenull/) · [DEV Community](https://dev.to/davenull311) · [Stack Overflow](https://stackoverflow.com/users/9586535/dave)
 
-<!--- <hr style="border:none; border-top:1px dotted #f00; color:#fff; height:1px; width:80%"> -->
+I support research computing at **Oak Ridge National Laboratory**. I work with Linux, OpenStack, and Ceph to keep the compute and storage systems researchers rely on running smoothly.
 
------
+One of my favorite problems is figuring out why a workload slowed down. The answer might be in the virtual machine, on its host, or somewhere along the storage path. I write tools that help the next engineer find it faster.
 
+Before moving into research computing, I worked in cloud solutions architecture and integration engineering. I'm also a Marine Corps infantry veteran, husband, father, musician, writer, and advocate for fellow veterans.
 
-<!--- Public profile feeds -->
-##### Latest blog posts
+## Featured projects
 
-<!-- BLOG-POST-LIST:START -->- [WHITE PAPER: Natural Language Processing for Text Analytics](https://dev.to/davenull311/white-paper-natural-language-processing-nlp-for-text-analytics-17lo) 
-- [THE INTERNET OF THINGS: Securing the American Infrastructure with IoT](https://dev.to/davenull311/the-internet-of-things-securing-the-american-infrastructure-with-iot-41lk) 
+| Project | What you'll find |
+| --- | --- |
+| [GenAI RAG](https://github.com/davenull311/GenAI_RAG) | Prototype notebooks for querying documents locally with Ollama, LangChain, and ChromaDB. |
+| [Databricks notebook CI/CD](https://github.com/davenull311/DatabricksNotebooksCICD) | A sample Azure DevOps pipeline with reusable YAML templates and PowerShell for deploying Python notebooks. |
+| [Image recognition](https://github.com/davenull311/image-recognition-app) | A Dockerized app connecting a Node.js interface to a FastAPI service running ResNet50, including a look at how the model classified my own profile photo. |
+| [Portfolio source](https://github.com/davenull311/davenull311.github.io) | How I build and publish [my portfolio](https://davenull311.github.io/) and local business website demos with Flask and GitHub Pages. |
+
+## Engineering work
+
+- **Research infrastructure** — Troubleshoot Linux performance, plan capacity, and support virtual machines and distributed storage.
+- **Automation and reliability** — Build inventory, quota, and monitoring tools. Use incident history to spot recurring problems.
+- **Software and cloud architecture** — Design APIs, integrate data services, and automate deployments across environments.
+
+| Area | Tools and technologies |
+| --- | --- |
+| Systems and storage | RHEL, Rocky Linux, OpenStack, KVM, Ceph, NFS, Cinder, Manila |
+| Automation and monitoring | Python, Bash, PowerShell, Zabbix, GitHub Actions, GitLab CI/CD |
+| Cloud and data | Azure, AWS, Docker, Azure DevOps, Databricks, Azure Data Factory, PostgreSQL, SQL Server |
+| Applications and AI | Java, C#, JavaScript, .NET, Flask, FastAPI, Node.js, TensorFlow, Ollama, LangChain, ChromaDB |
+
+## In my home lab
+
+I'm exploring GPU inference for local AI assistants, distributed workloads on Raspberry Pi clusters, and monitoring with Prometheus and Grafana. I'm also interested in how to prepare Linux systems for post-quantum cryptography and how to keep modular web apps affordable to host.
+
+## Education
+
+- Master of Computer Science studies — Arizona State University
+- B.S. in Computer Science — University of Maryland Global Campus
+
+## Technical writing
+
+<!-- BLOG-POST-LIST:START -->
+- [WHITE PAPER: Natural Language Processing for Text Analytics](https://dev.to/davenull311/white-paper-natural-language-processing-nlp-for-text-analytics-17lo)
+- [THE INTERNET OF THINGS: Securing the American Infrastructure with IoT](https://dev.to/davenull311/the-internet-of-things-securing-the-american-infrastructure-with-iot-41lk)
 <!-- BLOG-POST-LIST:END -->
 
-
-##### StackOverflow Activity
+## Stack Overflow activity
 
 <!-- STACKOVERFLOW:START -->
 - [Answer by Dave for I need to write a filter function &lpar;I think&rpar; that returns a unique &quot;ID&quot; only if all &quot;Type&quot; =&quot;b&quot;](https://stackoverflow.com/questions/78090189/i-need-to-write-a-filter-function-i-think-that-returns-a-unique-id-only-if-a/78090377#78090377)
 - [Answer by Dave for If And formula in Excel](https://stackoverflow.com/questions/78089903/if-and-formula-in-excel/78090174#78090174)
 - [PowerApps: Use HTML to modify form display in model-driven apps?](https://stackoverflow.com/questions/60416906/powerapps-use-html-to-modify-form-display-in-model-driven-apps)
-- [How can I retrieve _POST data from a form created with a foreach loop?](https://stackoverflow.com/questions/54598012/how-can-i-retrieve-post-data-from-a-form-created-with-a-foreach-loop)
 <!-- STACKOVERFLOW:END -->
 
+---
 
------
-
-<!--- Technology stack section -->         
-#### Technology Stack:
-<p> 
-Programming Languages: 
-- C#, Java, Python, JavaScript, TSQL, PHP, C++, Solidity, HTML, CSS
-
-Frameworks & Libraries:
-- .NET, Blazor, Angular, React, ASP.NET, Node.js, Flask
-
-Distributed Systems & APIs:
-- Designed scalable, distributed solutions using Azure Databricks, Azure Data Factory, and event-driven triggers
-- Developed secure, load-balanced REST APIs with tools like Postman, Flask, and ASP.NET
-
-Containerization & Cloud:
-- Hands-on experience with Docker for containerizing backend components.
-- Extensive deployment experience in Azure and AWS; familiar with orchestration principles via Azure DevOps and ARM
-
-Databases:
-- SQL, PostgreSQL, Oracle, CosmosDB, NoSQL, Graph and Vector
-
-DevOps & CI/CD:
-- Azure DevOps, GitHub Actions, JFrog Artifactory, automation in CI/CD pipelines
-
-Agile & Process Improvement:
-- Scrum, SAFe; extensive experience in Agile ceremonies, mentoring, and process automation
-
-Security & Compliance:
-- Applied Zero Trust principles, risk mitigation, continuous monitoring, regulatory compliance adherence
-</p>
-
------
-
-<!--- Contact me section -->
-### Connect with me:
-<p>
-	<a href="https://www.linkedin.com/in/davenull/">
-		<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=plastic&logo=linkedin&logoColor=white" class="badges" />
-	</a>
-	<a href="https://stackoverflow.com/users/9586535/dave">
-        <img src="https://img.shields.io/badge/stack%20overflow-FE7A16?logo=stack-overflow&logoColor=white&style=plastic" class="badges" />
-    </a>
-    <a href="https://dev.to/davenull311">
-        <img src="https://img.shields.io/badge/DEV.TO-%230A0A0A.svg?&style=plastic&logo=dev.to&logoColor=white" class="badges" />
-    </a>
-</p>
-<!--
-**davenull311/davenull311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+*The projects and opinions I share here are my own and do not represent my employer.*
