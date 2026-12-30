@@ -1,0 +1,45 @@
+name: Update GitHub Profile
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Mondays at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-update
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the profile
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # The default template puts each Markdown list and its markers on separate lines.
+      - name: Update DEV Community articles
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
+        with:
+          comment_tag_name: BLOG-POST-LIST
+          feed_list: https://dev.to/feed/davenull311
+          max_post_count: '3'
+          commit_message: 'docs: update technical articles'
+          retry_count: '3'
+          retry_wait_time: '5'
+
+      # A DEV outage should not prevent the second feed from refreshing.
+      - name: Update Stack Overflow activity
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
+        with:
+          comment_tag_name: STACKOVERFLOW
+          feed_list: https://stackoverflow.com/feeds/user/9586535
+          max_post_count: '3'
+          commit_message: 'docs: update Stack Overflow activity'
+          retry_count: '3'
+          retry_wait_time: '5'
